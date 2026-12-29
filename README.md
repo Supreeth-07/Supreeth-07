@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+· LinkedIn www.linkedin.com/in/supreeth-adisheshan
+
+Open to connecting with professionals working in Artificial Intelligence, Machine Learning, Generative AI, Backend Engineering, and Solution Architecture.
 <!--
 **Supreeth-07/Supreeth-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
